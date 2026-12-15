@@ -1,58 +1,135 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# LocalKart Groceries
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A grocery shopping web application built using Laravel. LocalKart aims to make everyday grocery shopping simple and convenient by allowing customers to browse products, manage their shopping cart, and place orders.
 
-## About Laravel
+## Project Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+LocalKart is a neighbourhood grocery store platform designed for customers to explore everyday essentials online. The application is being developed as part of a Full Stack Development internship project.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Features
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### Current Implementation
 
-## Learning Laravel
+- Home page with a clean and responsive layout.
+- Product listing page.
+- Shopping cart page.
+- Navigation between core pages.
+- Blue-themed user interface.
+- Reusable Blade layout and navigation components.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Planned Features
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- Customer registration and login.
+- Product management for administrators.
+- Add, edit, and delete products.
+- Product image uploads.
+- Session-based shopping cart.
+- Order placement with Cash on Delivery.
+- Order confirmation emails.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## Technology Stack
 
-## Agentic Development
+- **Backend:** PHP, Laravel
+- **Frontend:** HTML, CSS, JavaScript, Blade
+- **Database:** MySQL
+- **Development Environment:** XAMPP
+- **Version Control:** Git and GitHub
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Project Structure
 
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```text
+localkart-groceries/
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── public/
+│   └── css/
+│       └── style.css
+├── resources/
+│   └── views/
+│       ├── layouts/
+│       │   └── app.blade.php
+│       ├── includes/
+│       │   └── navbar.blade.php
+│       ├── products/
+│       │   └── index.blade.php
+│       ├── cart/
+│       │   └── index.blade.php
+│       └── home.blade.php
+├── routes/
+│   └── web.php
+├── .env.example
+├── artisan
+└── composer.json
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## Installation and Setup
 
-## Contributing
+### Prerequisites
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- PHP
+- Composer
+- MySQL
+- XAMPP
+- Node.js and npm
 
-## Code of Conduct
+### Steps
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+1. Clone the repository:
 
-## Security Vulnerabilities
+```bash
+git clone https://github.com/ssahaanaa/cynaris-internship-sri-project.git
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+2. Navigate to the Laravel project:
 
-## License
+```bash
+cd cynaris-internship-sri-project/localkart-groceries
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+3. Install PHP dependencies:
+
+```bash
+composer install
+```
+
+4. Create the environment file:
+
+```bash
+cp .env.example .env
+```
+
+On Windows PowerShell, use:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+5. Generate the application key:
+
+```bash
+php artisan key:generate
+```
+
+6. Start the Laravel development server:
+
+```bash
+php artisan serve
+```
+
+7. Open the application:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Project Status
+
+**Week 1 – UI Skeleton:** Implemented.
+
+Backend functionality, database integration, authentication, product management, and checkout are planned for subsequent development stages.
+
+## Author
+
+Developed as part of a Full Stack Development Internship project.

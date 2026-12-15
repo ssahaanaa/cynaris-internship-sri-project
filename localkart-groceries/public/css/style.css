@@ -1,0 +1,284 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F8FC;
+    color: #26374A;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.site-header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E3EAF1;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #17365D;
+}
+
+.nav-links {
+    display: flex;
+    gap: 34px;
+}
+
+.nav-links a {
+    color: #526579;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #416A91;
+}
+
+.hero {
+    background-color: #DCE8F2;
+    padding: 110px 8%;
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #416A91;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    font-weight: 500;
+    color: #17365D;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    max-width: 490px;
+    color: #526579;
+    margin-bottom: 32px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    background-color: #17365D;
+    color: #FFFFFF;
+    border: 1px solid #17365D;
+    padding: 13px 27px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+    background-color: #416A91;
+    border-color: #416A91;
+}
+
+.categories,
+.benefits,
+.page-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 5%;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 500;
+    color: #17365D;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:not(.eyebrow) {
+    color: #687B8E;
+}
+
+.category-list,
+.benefit-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card,
+.benefit-list > div {
+    background-color: #FFFFFF;
+    border: 1px solid #E3EAF1;
+    padding: 30px 24px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover,
+.benefit-list > div:hover {
+    transform: translateY(-4px);
+}
+
+.category-card h3,
+.benefit-list h3 {
+    color: #17365D;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.category-card p,
+.benefit-list p {
+    color: #687B8E;
+    font-size: 13px;
+}
+
+.benefit-list {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E3EAF1;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.product-image {
+    min-height: 180px;
+    background-color: #EAF1F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #416A91;
+    font-size: 15px;
+}
+
+.product-details {
+    padding: 22px;
+}
+
+.product-details h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #26374A;
+    margin-bottom: 7px;
+}
+
+.product-details p {
+    color: #416A91;
+    margin-bottom: 17px;
+    font-size: 14px;
+}
+
+.cart-box {
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid #E3EAF1;
+    border-radius: 5px;
+    padding: 65px 25px;
+}
+
+.cart-box h2 {
+    color: #17365D;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.cart-box p {
+    color: #687B8E;
+    margin-bottom: 28px;
+}
+
+.site-footer {
+    background-color: #17365D;
+    color: #F5F8FC;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 13px;
+}
+
+.site-footer p {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .category-list,
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefit-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .category-list,
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h1,
+    .section-heading h2 {
+        font-size: 26px;
+    }
+}
